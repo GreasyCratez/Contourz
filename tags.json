@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "contourz",
+  "kind": "instrument",
+  "style": "polysynth",
+  "family": "Synth",
+  "tags": [
+    "experimental",
+    "digital",
+    "polyphonic",
+    "pads",
+    "keys",
+    "bells",
+    "bass",
+    "texture"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "stereo"
+  ],
+  "vst3": "Instrument|Synth"
+}

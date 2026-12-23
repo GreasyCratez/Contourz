@@ -1,0 +1,18 @@
+{
+  "name": "Contourz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Cntz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/contourz-arm32.so",
+  "file64": "VST/contourz-arm64.so",
+  "description": "Wave terrain synthesizer. The sound is a walk over a landscape: an orbit loops across a map of hills and valleys, one lap is one cycle of the wave, and the height along the way is what you hear. Smooth ground is soft and pure, broken ground is bright. Thirteen terrains that blend into each other, an orbit you place with a finger and then resize, stretch, spin and fold into petals, wind that carries it across the map, two readers for stereo, a detuned twin, a filter, two envelopes, an LFO, chorus, delay and reverb. The map shows the orbit and the wave it makes while you play. Up to eight voices, 40 programs.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}

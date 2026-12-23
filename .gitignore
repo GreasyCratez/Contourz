@@ -1,0 +1,35 @@
+# Build output: python tools/build_all.py regenerates all of it, including the skin and its previews' source
+build/
+dist/
+release/
+skins/
+
+# Companion plugins in subfolders build the same way
+*/build/
+*/skins/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local source snapshots
+backup/
+
+# Stray Windows device-name file
+NUL
+nul
+
+# Internal working notes (not part of the release)
+docs/DESIGN.md
+docs/PLAN.md
+docs/HANDBOOK-ENTRY.md
+
+# Generated previews that are not shown anywhere (the plain page previews are kept)
+docs/skin-preview/*Q-Link frames*.png
+docs/skin-preview/sdk/
+docs/skin-preview/specimen-states.png
